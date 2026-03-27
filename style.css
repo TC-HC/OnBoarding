@@ -1,0 +1,46 @@
+.title{
+    padding: 80px;
+    background-color: rgb(125, 255, 65);
+    border: 28px ridge black;
+    text-align: center;
+    width: 500px;
+    height: 50px;
+    margin: 0 auto;
+}
+
+.name{
+    padding: 20px;
+    font-size: 20px;
+    background-color: black;
+    border: 12px solid rgb(255, 200, 200);
+    text-align: center;
+    width: 200px;
+}
+
+.nickname{
+    padding: 20px;
+    font-size: 20px;
+    background-color: black;
+    border: 12px solid rgb(0, 23, 87);
+    text-align: center;
+    width: 200px;
+}
+
+#hello{
+    background-color: black
+}
+
+body {
+    background-color: lightskyblue;
+    background-image: url("happy.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 400px;
+    height: 1600px;
+    text-align: center;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+}
